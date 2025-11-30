@@ -1,0 +1,674 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 31px 150px;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+nav a {
+    font-family: Roboto;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #ad1313;
+    text-decoration: none;
+
+}
+
+nav a:hover {
+    color: #500101
+}
+
+.btn {
+    width: 155px;
+    height: 46px;
+    border-radius: 5px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    color: #DC780B;
+    border: 1.5px solid #DC780B;
+
+}
+
+
+
+
+
+
+#hero {
+    padding: 75px 130px;
+}
+
+#hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#hero h1 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 48.83px;
+    text-transform: capitalize;
+    white-space: nowrap;
+
+
+}
+
+#hero h1 span {
+    color: #ff5050;
+}
+
+#hero p {
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    margin: 40px 0;
+    white-space: nowrap;
+
+}
+
+#hero .content {
+    width: 600px;
+}
+
+
+.btn-taxt {
+    width: 158px;
+    height: 60px;
+    border-radius: 5px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    color: #DC780B;
+    border: 1.5px solid #DC780B;
+    margin-left: 30px;
+
+
+
+
+
+}
+
+.btn-taxt1 {
+    width: 158px;
+    height: 60px;
+    border-radius: 5px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    color: #DC780B;
+    border: 1.5px solid #f1ad63;
+
+
+}
+
+.btn-taxt:hover {
+    background-color: #f1ad63;
+    color: #500101;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #f1ad63;
+    color: #920707;
+    border: none;
+}
+
+.container-1 .text1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.text-orang {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #DC780B;
+}
+
+.text-rang {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    text-transform: capitalize;
+
+}
+
+/* bu box 1 oylasi esdan chiqmaslik uchun yozib quydim yana esa uni topish oson  buladi */
+
+.box1 {
+    width: 300px;
+    height: 228px;
+}
+
+.box1 h2 {
+    text-align: center;
+    margin-top: 33px;
+    margin-bottom: 10px;
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.box1 p {
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 13px;
+
+
+}
+
+
+/* bu box 2 oylasi esdan chiqmaslik uchun yozib quydim yana esa uni topish oson  buladi */
+.box2 {
+    width: 300px;
+    height: 228px;
+}
+
+.box2 h2 {
+    text-align: center;
+    margin-top: 33px;
+    margin-bottom: 10px;
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.box2 p {
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 13px;
+
+
+}
+
+
+/* bu box 3 oylasi esdan chiqmaslik uchun yozib quydim yana esa uni topish oson  buladi */
+.box3 {
+    width: 300px;
+    height: 228px;
+}
+
+.box3 h2 {
+    text-align: center;
+    margin-top: 33px;
+    margin-bottom: 10px;
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.box3 p {
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 13px;
+
+
+}
+
+/* Bu esa box larni tugash joyi */
+
+
+
+
+/* bu esa 2 rasim va boshqa dizayinlar kodi bularsiz box va img rasimlarni tuh=g;irlab bulmaydi 
+sardor bu hamasini eslab qol sanga kerak buladi shularni eslab qol bu sanga kerak buladi uzimga uzim mativatsiya sardor 🤣 */
+
+.content-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+    margin-top: 44px;
+    margin-bottom: 123px;
+}
+
+.content-1 img {
+    margin-left: 128px;
+    margin-top: 22px;
+
+}
+
+/* Bu esa qushilib ketmasligi uchun yozib quyapman sardorbek  */
+
+
+/* Bu esa 3 hero desam ha buladi qara bu kod ham bulmasa  3yaniy hero 3 dagi barcha kodlar ishlamaydi yaniy masalan img ishlamaydi yana text ham ishlamaydi yana p va h2 ular ishlamaydi shuning uchun conainer va containt kerak buladi  */
+
+.container-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 97px;
+}
+
+
+
+.container-2 img {
+    border-radius: 35px;
+}
+
+
+.content-2 .img-h2 {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: orange;
+}
+
+.content-2 h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    margin-bottom: 30px;
+
+
+}
+
+.content-2 p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    color: #150C01;
+    margin-bottom: 29px;
+}
+
+.content-2 button {
+    width: 155px;
+    height: 46px;
+    border-radius: 5px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    color: #DC780B;
+    border: 1.5px solid #DC780B;
+}
+
+.img-btn:hover {
+    background-color: #f1ad63;
+    color: #500101;
+    border: none;
+}
+
+/* qara bu esa ohirgi qismi qushilib ketmaslik uchun yasaladi */
+
+
+
+
+/* Bu esa container 3  bu nimaga kerak disalarning bu ovqat yaniy fas food ovqatlar topip beradiagn bulib button bosalarning uzi sixga niam ovqatligini yana zakaz qi;asizmi deb aytadi */
+
+.container-3 {
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.menu-label {
+    color: #ff8c42;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #7f8c8d;
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.menu-item {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+.menu-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.menu-content {
+    padding: 20px;
+}
+
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.menu-title {
+    font-size: 24px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.menu-price {
+    font-size: 24px;
+    color: #ff8c42;
+    font-weight: 700;
+}
+
+.menu-description {
+    color: #7f8c8d;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.menu-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-button {
+    background: #ff8c42;
+    border: none;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.add-button:hover {
+    background: #e67a32;
+}
+
+.rating {
+    color: #ffc107;
+    font-size: 18px;
+}
+
+.learn-more {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.learn-more-btn {
+    background: #ff8c42;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.learn-more-btn:hover {
+    background: #e67a32;
+}
+
+/* Responsive dizayn */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+}
+
+/* Bu esa containerni oxirgi dugash joyi bulib adashib ketmasligi uchun yordam beradi */
+
+
+.container-4 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 125px;
+}
+
+
+.content-4 .img-h2 {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: orange;
+
+}
+
+.content-4 h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+}
+
+.content-4 p {
+    margin-top: 29px;
+}
+
+/* bu container-4  va content-4 bular qilingan hamasi faqat adashib ketmaslik uchun yozib quyapman adashib ketsa chalkash bulib ketishi mumkun */
+
+
+.button-btn {
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    margin-top: 50px;
+    gap: 30px;
+
+}
+
+.button-btn .btn-1 {
+    width: 163px;
+    height: 48px;
+    border-radius: 5px;
+    background-color: #150C01;
+
+}
+
+
+.button-btn .btn-2 {
+    width: 163px;
+    height: 48px;
+    border-radius: 5px;
+    background-color: white;
+    border: 1.5px solid #150C01
+}
+
+/* bu dugadi adashmaslik uchun yozib quyapman */
+
+/* BU esa .container-5 bu ham bizga kirak bulgan qizsmi bu qismini qilmaganimizda dizayin uxshamasdi bu qisminiham buldig bu digani sayitimiz ham dugay dib qoldi  */
+
+.container-5 {
+    text-align: center;
+    margin-top: 140px;
+}
+
+.container-5 .img-h2 {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #DC780B;
+
+}
+
+.container-5 h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    vertical-align: middle;
+}
+
+.container-5 p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    vertical-align: middle;
+    margin-top: 23px;
+
+}
+
+.container-5 h3 {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #000000;
+    margin-top: 50px;
+}
+
+.container-5 h4 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    text-transform: uppercase;
+
+}
+ /* BU esa container-5 oxirgi tugatgan joyim yozgan kodimiz chalkashin qolmaslik uchun yozib quydim */
+
+
+
+/* BU esa .container-6 bulib bu ham eng kerakli joyi bulib nima ovqat buyirtma bersa yozib quadigan yaniy isimini yozib quyadigan joy bota input va button ishlatilgan bular bulmasa sayt ham bitmasdi hamaga raxmat sayitimiz ham uz nixoyasiga yetdi */
+
+.container-6 {
+    text-align: center;
+}
+
+.container-6 .text {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: orange;
+    margin-top: 235px;
+}
+
+.container-6 h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.input-btn {
+    margin-top: 70px;
+}
+
+.input-btn input {
+    width: 590px;
+    height: 75px;
+    border-radius: 10px;
+    padding-left: 32px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    vertical-align: middle;
+
+}
+
+.input-btn button {
+    width: 156px;
+    height: 75px;
+    border-radius: 10px;
+    background-color: orange;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    vertical-align: middle;
+    border: none;
+    color: white;
+
+}
+
+/* Man .container-6  man yaniy adashib ketmasligim uchun yozib quyapman hamaga xayir */
+
+
+
+/* BU yanaman man bu ohirgi gapirishim yaniy sayitimiz oxiriga yeti yaniy saytni 100% bitirdim buni 3 kishi qilgan shuni aytib quydim va hayir */
+main{
+    margin-bottom: 200px;
+}
+ 
+
+/* .................................................. */
